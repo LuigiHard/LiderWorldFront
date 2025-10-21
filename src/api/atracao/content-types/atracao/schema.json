@@ -1,0 +1,21 @@
+{
+  "kind": "collectionType",
+  "collectionName": "atracoes",
+  "info": {
+    "singularName": "atracao",
+    "pluralName": "atracoes",
+    "displayName": "Atrações"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "nome": {
+      "type": "string"
+    },
+    "image": {
+      "type": "string"
+    }
+  }
+}

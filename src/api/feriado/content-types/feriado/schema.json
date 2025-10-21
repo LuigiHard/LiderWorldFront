@@ -1,0 +1,22 @@
+{
+  "kind": "collectionType",
+  "collectionName": "feriados",
+  "info": {
+    "singularName": "feriado",
+    "pluralName": "feriados",
+    "displayName": "Feriados"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "dia": {
+      "type": "date",
+      "required": true
+    },
+    "nome_do_feriado": {
+      "type": "string"
+    }
+  }
+}

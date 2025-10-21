@@ -1,0 +1,59 @@
+{
+  "kind": "collectionType",
+  "collectionName": "products",
+  "info": {
+    "singularName": "product",
+    "pluralName": "products",
+    "displayName": "Product",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "featured": {
+      "type": "boolean"
+    },
+    "price": {
+      "type": "string"
+    },
+    "type": {
+      "type": "string"
+    },
+    "category": {
+      "type": "string"
+    },
+    "shipping": {
+      "type": "boolean"
+    },
+    "image": {
+      "type": "string"
+    },
+    "image_checkout": {
+      "type": "string"
+    },
+    "description": {
+      "type": "richtext"
+    },
+    "ordem": {
+      "type": "integer"
+    },
+    "promotion_enabled": {
+      "type": "boolean",
+      "default": false
+    },
+    "promotion_price_2": {
+      "type": "string"
+    },
+    "promotion_price_3": {
+      "type": "string"
+    },
+    "promotion_price_4": {
+      "type": "string"
+    }
+  }
+}

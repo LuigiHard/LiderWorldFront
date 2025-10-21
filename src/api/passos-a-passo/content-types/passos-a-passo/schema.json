@@ -1,0 +1,22 @@
+{
+  "kind": "singleType",
+  "collectionName": "passos_a_passos",
+  "info": {
+    "singularName": "passos-a-passo",
+    "pluralName": "passos-a-passos",
+    "displayName": "Passo a passo",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "desktop": {
+      "type": "string"
+    },
+    "mobile": {
+      "type": "string"
+    }
+  }
+}

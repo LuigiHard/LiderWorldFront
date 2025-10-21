@@ -1,0 +1,50 @@
+{
+  "name": "circo-api-v-2",
+  "private": true,
+  "version": "0.1.0",
+  "description": "A Strapi application",
+  "scripts": {
+    "develop": "strapi develop",
+    "start": "strapi start",
+    "build": "strapi build",
+    "strapi": "strapi",
+    "deploy": "strapi deploy",
+    "custom-build-script": "npm install && npm run build"
+  },
+  "dependencies": {
+    "@strapi/plugin-cloud": "4.25.3",
+    "@strapi/plugin-i18n": "4.25.3",
+    "@strapi/plugin-users-permissions": "4.25.3",
+    "@strapi/provider-email-nodemailer": "^5.9.0",
+    "@strapi/strapi": "4.25.3",
+    "axios": "^1.7.9",
+    "better-sqlite3": "8.6.0",
+    "circo-api-v-2": "file:",
+    "install": "^0.13.0",
+    "jimp": "^0.16.1",
+    "koa-body": "^6.0.1",
+    "mercadopago": "^2.2.0",
+    "npm": "^11.0.0",
+    "pagarme": "^4.35.2",
+    "pg": "^8.13.1",
+    "qrcode-reader": "^1.0.4",
+    "raw-body": "^2.5.2",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "react-router-dom": "5.3.4",
+    "stripe": "^16.2.0",
+    "styled-components": "5.3.3",
+    "translate-google": "^1.5.0"
+  },
+  "author": {
+    "name": "A Strapi developer"
+  },
+  "strapi": {
+    "uuid": "ca3f4d6a-9443-4154-b817-a0d16c6927a0"
+  },
+  "engines": {
+    "node": "20.9.0",
+    "npm": "<=10.2.0"
+  },
+  "license": "MIT"
+}

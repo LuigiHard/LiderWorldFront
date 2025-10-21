@@ -1,0 +1,18 @@
+{
+  "kind": "singleType",
+  "collectionName": "imagem_drones",
+  "info": {
+    "singularName": "imagem-drone",
+    "pluralName": "imagem-drones",
+    "displayName": "imagem-drone"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "image": {
+      "type": "string"
+    }
+  }
+}

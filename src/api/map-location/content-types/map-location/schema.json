@@ -1,0 +1,25 @@
+{
+  "kind": "singleType",
+  "collectionName": "map_locations",
+  "info": {
+    "singularName": "map-location",
+    "pluralName": "map-locations",
+    "displayName": "map-location",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "address": {
+      "type": "string"
+    },
+    "google_maps_link": {
+      "type": "string"
+    },
+    "text": {
+      "type": "string"
+    }
+  }
+}

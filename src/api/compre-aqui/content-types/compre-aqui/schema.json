@@ -1,0 +1,18 @@
+{
+  "kind": "singleType",
+  "collectionName": "compre_aquis",
+  "info": {
+    "singularName": "compre-aqui",
+    "pluralName": "compre-aquis",
+    "displayName": "Compre Aqui"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "image": {
+      "type": "string"
+    }
+  }
+}

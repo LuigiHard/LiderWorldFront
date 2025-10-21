@@ -1,0 +1,65 @@
+{
+  "kind": "collectionType",
+  "collectionName": "orders",
+  "info": {
+    "singularName": "order",
+    "pluralName": "orders",
+    "displayName": "Order",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string"
+    },
+    "telephone": {
+      "type": "string"
+    },
+    "chargeTotal": {
+      "type": "decimal"
+    },
+    "orderTotal": {
+      "type": "string"
+    },
+    "cartItems": {
+      "type": "json"
+    },
+    "numItemsInCart": {
+      "type": "integer"
+    },
+    "status": {
+      "type": "string"
+    },
+    "user_id": {
+      "type": "string"
+    },
+    "cpf": {
+      "type": "string"
+    },
+    "paymentMethod": {
+      "type": "string"
+    },
+    "pagarmeTransactionId": {
+      "type": "string"
+    },
+    "pixQrCodeUrl": {
+      "type": "string"
+    },
+    "refutedReason": {
+      "type": "string"
+    },
+    "cartTotal": {
+      "type": "string"
+    },
+    "pixCopyCode": {
+      "type": "string"
+    },
+    "emailSent": {
+      "type": "boolean",
+      "default": false
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "kind": "singleType",
+  "collectionName": "promobanners",
+  "info": {
+    "singularName": "promobanner",
+    "pluralName": "promobanners",
+    "displayName": "promobanner"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "image": {
+      "type": "string"
+    }
+  }
+}
